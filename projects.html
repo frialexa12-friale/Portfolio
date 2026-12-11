@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Projects | Frida Cruz Rodriguez</title>
+    <meta
+      name="description"
+      content="Coding, data analysis, and class projects by Frida Cruz Rodriguez."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-header">
+      <nav class="top-nav" aria-label="Main">
+        <a class="logo-box" href="index.html"
+          ><span class="logo-circle"></span><span>Frida Cruz Rodriguez</span></a
+        >
+        <div class="links">
+          <a href="index.html">Home</a>
+          <a href="projects.html" aria-current="page">Projects</a>
+          <a href="contact.html">Contact</a>
+          <a href="resume.html">Resume</a>
+        </div>
+        <a href="Cruz_Frida_Resume.pdf" class="btn-filled" download>Download Resume</a>
+      </nav>
+    </div>
+    <main>
+      <h1>Projects</h1>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button data-filter="All" class="active" aria-pressed="true">All</button
+        ><button data-filter="Coding" aria-pressed="false">Coding projects</button>
+        <button data-filter="Data analysis" aria-pressed="false">Data analysis</button
+        ><button data-filter="Class assignments" aria-pressed="false">Class assignments</button>
+      </div>
+      <div id="project-list"></div>
+    </main>
+    <footer>© Frida Cruz Rodriguez · Boulder, CO</footer>
+    <script src="script.js"></script>
+  </body>
+</html>

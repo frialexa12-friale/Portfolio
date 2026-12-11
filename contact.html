@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact | Frida Cruz Rodriguez</title>
+    <meta name="description" content="Contact Frida Cruz Rodriguez." />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-header">
+      <nav class="top-nav" aria-label="Main">
+        <a class="logo-box" href="index.html"
+          ><span class="logo-circle"></span><span>Frida Cruz Rodriguez</span></a
+        >
+        <div class="links">
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html" aria-current="page">Contact</a>
+          <a href="resume.html">Resume</a>
+        </div>
+        <a href="Cruz_Frida_Resume.pdf" class="btn-filled" download>Download Resume</a>
+      </nav>
+    </div>
+    <main>
+      <h1>Connect with me.</h1>
+      <p class="plain">
+        Email: <a href="mailto:frcr6311@colorado.edu">frcr6311@colorado.edu</a><br />Personal:
+        <a href="mailto:frialexa12@gmail.com">frialexa12@gmail.com</a><br />LinkedIn:
+        <a href="https://www.linkedin.com/in/frida-cruz-04r">linkedin.com/in/frida-cruz-04r</a
+        ><br />Boulder, CO
+      </p>
+      <h2>Send a message</h2>
+      <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <label for="name">Name</label><input id="name" name="name" required />
+        <label for="email">Email</label><input id="email" name="email" type="email" required />
+        <label for="message">Message</label
+        ><textarea id="message" name="message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </main>
+    <footer>© Frida Cruz Rodriguez · Boulder, CO</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
